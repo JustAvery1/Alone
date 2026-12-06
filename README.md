@@ -10,10 +10,10 @@ A first-person survival horror game made in Unity and Blender featuring eerie sc
 
 
 ## Technologies
--Unity 6
--Blender 5.2
--Git and LFS
--Photopea
+- Unity 6
+- Blender 5.2
+- Git and LFS
+- Photopea
 
 
 ## Credits
@@ -100,6 +100,6 @@ Sound Effect by <a href="https://pixabay.com/users/dragon-studio-38165424/?utm_s
 ## AI Usage
 AI was used to assist in the development of this project. 
 Usage:
--Code structuring and debugging
--2 model structures, later redesigned in Blender
+- Code structuring and debugging
+- 2 model structures, later redesigned in Blender
 
